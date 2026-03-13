@@ -44,7 +44,7 @@ pip install pyterminal-emulator
 Or install from source:
 
 ```
-git clone https://github.com/ap1311/pyterminal-emulator
+git clone https://github.com/aaravshah1311/pyterminal-emulator
 cd pyterminal
 python setup.py install
 ```
@@ -106,9 +106,7 @@ This project is for educational purposes only. It does not provide a full Linux 
 
 ## [~] Find Me on :
 
-- [![Github](https://img.shields.io/badge/Github-Aarav-white?style=for-the-badge&logo=github)](https://github.com/Ap1311/)
+- [![Github](https://img.shields.io/badge/Github-Aarav-white?style=for-the-badge&logo=github)](https://github.com/aaravshah1311/)
 
-- [![Gmail](https://img.shields.io/badge/Gmail-Aarav-red?style=for-the-badge&logo=gmail)](mailto:aaravprogrammers@gmail.com)
+- [![Portfolio](https://img.shields.io/badge/Portfolio-Aarav-red?style=for-the-badge)](https://aaravshah1311.is-great.net)
 
-- [![Telegram](https://img.shields.io/badge/Telegram-Aarav-skyblue?style=for-the-badge&logo=telegram)](https://t.me/aaravprogrammers)
-- [![WhatsApp](https://img.shields.io/badge/WhatsApp-Aarav-green?style=for-the-badge&logo=whatsapp)](https://wa.me/+919429252709)
